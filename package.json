@@ -48,8 +48,8 @@
     "rimraf": "^6.1.4"
   },
   "devDependencies": {
-    "@sequencemedia/eslint-config-standard": "0.4.12",
-    "eslint": "10.16.0",
+    "@sequencemedia/eslint-config-standard": "0.4.13",
+    "eslint": "10.17.0",
     "globals": "^17.15.0",
     "husky": "^9.1.7"
   },
