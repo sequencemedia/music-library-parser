@@ -45,10 +45,10 @@
   "dependencies": {
     "cross-env": "^10.1.0",
     "debug": "^4.4.3",
-    "rimraf": "^6.1.4"
+    "rimraf": "^6.1.5"
   },
   "devDependencies": {
-    "@sequencemedia/eslint-config-standard": "0.4.14",
+    "@sequencemedia/eslint-config-standard": "0.4.15",
     "eslint": "10.17.0",
     "globals": "^17.15.0",
     "husky": "^9.1.7"
